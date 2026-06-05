@@ -39,7 +39,7 @@
     "@emotion/react": "^11.14.0",
     "@emotion/server": "^11.11.0",
     "@types/react": "^19.1.10",
-    "next": "^15.4.6",
+    "next": "^16.2.7",
     "react": "^19.1.1"
   },
   "peerDependencies": {
